@@ -85,7 +85,7 @@ export default function Layout() {
               title: "Contact Direct",
               links: [
                 {
-                  text: "Call +1 870-926-9342",
+                  text: "Call +1 (870) 926-9342",
                   href: "tel:+18709269342"
                 },
                 {
