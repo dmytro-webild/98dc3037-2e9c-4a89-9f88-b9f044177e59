@@ -46,7 +46,7 @@ export default function HomePage() {
             },
             {
               label: "Trimming Service",
-              title: "Precision Weed Eating",
+              title: "Precision Weed Trimming",
               imageSrc: "https://img.b2bpic.net/free-photo/gardening-concept-with-female-hands_23-2148127973.jpg",
               imageAlt: "Gardener trimming lawn edges with a weed trimmer",
               description: "Clean line trimming around fences, flower beds, and hard-to-reach areas for sharp borders."
@@ -214,7 +214,7 @@ export default function HomePage() {
 
       <div id="contact" data-webild-section="ContactTickForm" data-webild-section-id="ContactTickForm-1" data-section="contact">
         <ContactTickForm
-          title="Request Yard Service Demo"
+          title="Request Yard Service "
           submitText="Submit Request"
           successText="Demo form only. Please call or email us directly."
           readout="Jonesboro, AR 72401"
